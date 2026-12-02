@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cronômetro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header><h1>Cronômetro</h1></header>
+    <main>
+        <h2>Contador de tempo</h2>
+        <div id="tempo">00:00:00</div>
+        <div class="botoes">
+            <button id="iniciar">Iniciar</button>
+            <button id="pausar">Pausar</button>
+            <button id="zerar">Zerar</button>
+        </div>
+        <p class="mensagem">Atalhos: Espaço = iniciar/pausar | P = pausar | Esc = zerar</p>
+        <h3>Paradas registradas</h3>
+        <ol id="lista-paradas"></ol>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
