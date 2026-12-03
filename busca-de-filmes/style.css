@@ -1,0 +1,92 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f4f8;
+    color: #222;
+}
+header {
+    background: #263b63;
+    color: white; 
+    text-align: center;
+    padding: 24px 15px;
+}
+main {
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 8px; 
+    box-shadow: 0 2px 8px #00000012;
+}
+h2 {
+    margin-top: 0;
+    color: #263b63;
+}
+button {
+    border: 0;
+    border-radius: 5px;
+    padding: 10px 15px;
+    background: #31558b;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+button:hover {
+    background: #203d69;
+}
+input, textarea {
+    width: 100%;
+    padding: 11px;
+    margin: 7px 0;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    font: inherit;
+}
+.mensagem {
+    color: #555;
+    font-size: 14px;}
+@media (max-width: 600px) {
+    main {
+        margin: 12px;
+        padding: 18px;
+    }
+}
+
+#form-filmes {
+    display: flex;
+
+    gap: 8px;
+    align-items: center;
+}
+#form-filmes input { 
+flex: 1;
+}
+.filmes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+.filme {
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    padding: 12px;
+    background: #fafafa;
+}
+.filme img {
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+    background: #e9e9e9;}
+.filme h3 {
+    font-size: 17px;
+}
+@media (max-width: 600px) {
+    #form-filmes {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
